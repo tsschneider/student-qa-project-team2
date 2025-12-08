@@ -1,5 +1,4 @@
 # PBS-Wisconsin-Team-Two
-UW-Madison CS620 Capstone Project
 
 # File Upload & Audio Log Viewer  
 
@@ -9,7 +8,6 @@ A full-stack web app built with **React (Vite)** and **FastAPI** that allows use
 
 ## Repository Link  
 [GitHub Repository](https://github.com/manasdiy/PBS-Wisconsin-Team-Two)  
-*(Replace with your actual repository link.)*
 
 ---
 
