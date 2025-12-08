@@ -1,6 +1,27 @@
 # PBS-Wisconsin-Team-Two
 UW-Madison CS620 Capstone Project
 
+# File Upload & Audio Log Viewer  
+
+A full-stack web app built with **React (Vite)** and **FastAPI** that allows users to upload audio files, view waveform visualizations, and check logs for detected errors or warnings.  
+
+---
+
+## Repository Link  
+[GitHub Repository](https://github.com/manasdiy/PBS-Wisconsin-Team-Two)  
+*(Replace with your actual repository link.)*
+
+---
+
+## Set-Up Steps  
+
+### 1. Clone the repository  
+```bash
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+```
+
+
 ## What works
 
 ### Core functionalities
