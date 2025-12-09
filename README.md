@@ -15,9 +15,25 @@ A full-stack web app built with **React (Vite)** and **FastAPI** that allows use
 
 ### 1. Clone the repository  
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/manasdiy/PBS-Wisconsin-Team-Two
+cd PBS-Wisconsin-Team-Two
 ```
+### 2. Install Dependencies
+
+#### Backend
+
+```bash
+cd backend
+pip install fastapi uvicorn python-multipart
+```
+
+#### Frontend
+
+```bash
+cd frontend
+npm install
+```
+
 
 
 ## What works
