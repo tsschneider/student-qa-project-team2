@@ -34,7 +34,20 @@ cd frontend
 npm install
 ```
 
+### 3. Run the Project
 
+#### Start the Backend
+
+```bash
+cd backend
+uvicorn main:app --reload
+```
+#### Start the Frontend
+
+```bash
+cd frontend
+npm run dev
+```
 
 ## What works
 
